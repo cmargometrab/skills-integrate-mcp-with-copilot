@@ -12,13 +12,19 @@ A super simple FastAPI application that allows students to view and sign up for 
 1. Install the dependencies:
 
    ```
-   pip install fastapi uvicorn
+   pip install -r requirements.txt
    ```
 
-2. Run the application:
+2. Run the application from the repository root:
 
    ```
-   python app.py
+   python src/app.py
+   ```
+
+   Or run it directly with Uvicorn:
+
+   ```
+   uvicorn src.app:app --reload
    ```
 
 3. Open your browser and go to:
